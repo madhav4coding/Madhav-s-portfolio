@@ -8,7 +8,7 @@
 
   const CONFIG = {
     githubUrl: "https://github.com/madhav4coding",
-    linkedinUrl: "https://www.linkedin.com/in/madhav-agrawal",
+    linkedinUrl: "https://www.linkedin.com/in/madhav-agrawal-a59614362",
     contactEmail: "hello@madhavagrawal.dev",
     liveClientUrl: "https://shree-kv.vercel.app"
   };
