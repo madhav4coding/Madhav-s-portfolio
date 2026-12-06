@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhav Agrawal — Software Engineering, Computer Vision &amp; Fintech Systems</title>
+  <meta
+    name="description"
+    content="Portfolio of Madhav Agrawal — B.Tech Robotics & Automation (2025–2029) at Symbiosis Institute of Technology, Pune. Focused on Software Engineering, Computer Vision, Machine Learning, and Fintech Systems."
+  />
+  <meta name="theme-color" content="#09090B" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-mark" aria-label="Madhav Agrawal Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">madhav.agrawal</span>
+        <span class="brand-meta">SIT Pune</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#spotlight" class="nav-link">Spotlight</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#milestones" class="nav-link">Milestones</a>
+        <a href="#stack" class="nav-link">Stack</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="openCommandPaletteBtn"
+          aria-label="Open Command Palette (Ctrl + K)"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <span>Command</span>
+          <kbd id="cmdShortcutLabel">Ctrl K</kbd>
+        </button>
+        <button
+          type="button"
+          class="btn-header-contact"
+          id="headerContactBtn"
+        >
+          Contact
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO & IDENTITY -->
+    <section class="hero-section" id="hero">
+      <canvas id="dotMatrixCanvas" class="dot-matrix-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow reveal-stagger" data-delay="0">
+          <span class="status-indicator">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            SIT PUNE · BATCH 2025–2029
+          </span>
+          <span class="eyebrow-divider" aria-hidden="true">/</span>
+          <span class="eyebrow-degree">B.Tech Robotics &amp; Automation</span>
+        </div>
+
+        <h1 class="hero-title" id="heroTitle" aria-label="Madhav Agrawal">
+          Madhav Agrawal
+        </h1>
+
+        <p class="hero-subtitle" id="heroSubtitle">
+          Engineering reliable systems across Software Engineering, Computer Vision, Machine Learning, and Fintech Systems.
+        </p>
+
+        <div class="hero-focus-pills reveal-stagger" data-delay="360">
+          <span class="focus-tag">Software Engineering</span>
+          <span class="focus-tag">Computer Vision</span>
+          <span class="focus-tag">Machine Learning</span>
+          <span class="focus-tag">Fintech Systems</span>
+        </div>
+
+        <div class="hero-actions reveal-stagger" data-delay="480">
+          <a href="#spotlight" class="btn btn-primary magnetic-btn" data-magnetic>
+            <span>Explore OpenCV Spotlight</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 5v14M5 12l7 7 7-7"></path>
+            </svg>
+          </a>
+
+          <a
+            href="https://github.com/madhav4coding"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary magnetic-btn"
+            data-magnetic
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/madhav-agrawal"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary magnetic-btn"
+            id="heroLinkedinBtn"
+            data-magnetic
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary magnetic-btn"
+            id="heroContactBtn"
+            data-magnetic
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m3 7 9 6 9-6"></path>
+            </svg>
+            <span>Email / Contact</span>
+          </button>
+        </div>
+
+        <div class="hero-meta-bar reveal-stagger" data-delay="600">
+          <div class="meta-item">
+            <span class="meta-label">INSTITUTION</span>
+            <span class="meta-value">Symbiosis Institute of Technology, Pune</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">GITHUB</span>
+            <a href="https://github.com/madhav4coding" target="_blank" rel="noopener noreferrer" class="meta-value meta-link">
+              github.com/madhav4coding
+            </a>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">QUICK NAV</span>
+            <button type="button" class="meta-kbd-btn" id="heroCmdTrigger">
+              Press <kbd>Ctrl</kbd> + <kbd>K</kbd>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CENTERPIECE SPOTLIGHT — STUDENT FATIGUE DETECTION -->
+    <section class="section spotlight-section" id="spotlight">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div class="section-kicker">01 // CENTERPIECE SPOTLIGHT</div>
+          <div class="section-title-row">
+            <h2 class="section-title">Student Fatigue Detection While Studying</h2>
+            <span class="badge badge-emerald">OPENCV · REAL-TIME VISION</span>
+          </div>
+          <p class="section-desc">
+            Real-time webcam computer-vision suite combining facial landmarks and hand tracking — featuring a blink &amp; yawn-based study fatigue monitor (<code>Mode: study</code>), gesture-controlled mouse (<code>Mode: mouse</code>), and air drawing board (<code>Mode: draw</code>).
+          </p>
+          <div class="cv-feature-strip" aria-label="OpenCV Project Modes">
+            <span class="cv-mode-chip"><span class="cv-mode-dot"></span>Blink &amp; Yawn Fatigue Monitor (EyeDist &amp; MouthDist)</span>
+            <span class="cv-mode-chip"><span class="cv-mode-dot"></span>Gesture-Controlled Mouse</span>
+            <span class="cv-mode-chip"><span class="cv-mode-dot"></span>Air Drawing Board</span>
+          </div>
+        </div>
+
+        <article
+          class="card spotlight-card tactile-card filterable-project scroll-reveal"
+          id="spotlightCard"
+          data-project-id="fatigue-detection"
+          data-tech="Python,OpenCV,Data Structures & Algorithms (DSA),OOP"
+        >
+          <div class="card-spotlight-glow" aria-hidden="true"></div>
+
+          <div class="spotlight-top-bar">
+            <div class="spotlight-id-group">
+              <span class="mono-label">LIVE EAR &amp; DROWSINESS TELEMETRY SIMULATOR</span>
+              <div class="state-pill-live" id="earStateBadge" data-state="FOCUSED">
+                <span class="state-dot" aria-hidden="true"></span>
+                <span id="earStateText">FOCUSED</span>
+              </div>
+            </div>
+
+            <div class="spotlight-top-actions">
+              <div class="tech-tag-row">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">Data Structures &amp; Algorithms (DSA)</span>
+                <span class="tech-tag">OOP</span>
+              </div>
+              <a
+                href="https://www.linkedin.com/in/madhav-agrawal"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-outline"
+                id="spotlightLinkedinBtn"
+              >
+                <span>View on LinkedIn</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="simulator-grid">
+            <!-- Left: Animated 6-point Eye Landmark SVG + Controls -->
+            <div class="sim-panel sim-eye-panel">
+              <div class="sim-panel-header">
+                <span class="mono-label">6-POINT EYE LANDMARK MESH (p1–p6)</span>
+                <span class="mono-formula" id="earFormulaReadout">EAR = 0.312</span>
+              </div>
+
+              <div class="eye-svg-stage">
+                <svg
+                  id="eyeLandmarkSvg"
+                  viewBox="0 0 360 200"
+                  class="eye-svg"
+                  role="img"
+                  aria-label="Interactive 6-point eye landmark diagram showing p1 through p6 and live Eye Aspect Ratio"
+                >
+                  <defs>
+                    <pattern id="eyeGridPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+                      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+                    </pattern>
+                  </defs>
+                  <rect width="360" height="200" fill="url(#eyeGridPattern)" />
+
+                  <!-- Corner Reticle Brackets -->
+                  <path d="M16 30 V16 H30 M330 16 H344 V30 M16 170 V184 H30 M330 184 H344 V170" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.2" />
+
+                  <!-- Crosshair Axis -->
+                  <line x1="36" y1="100" x2="324" y2="100" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+                  <line x1="180" y1="24" x2="180" y2="176" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3" />
+
+                  <!-- Iris / Pupil Subtle Ring (scales with openness) -->
+                  <g id="eyeIrisGroup">
+                    <circle cx="180" cy="100" r="24" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.28)" stroke-width="1" />
+                    <circle cx="180" cy="100" r="9" fill="rgba(255,255,255,0.08)" />
+                  </g>
+
+                  <!-- Eye Polygon Fill & Contour -->
+                  <polygon
+                    id="eyeContourPolygon"
+                    points="65,100 132,68 228,68 295,100 228,132 132,132"
+                    fill="rgba(16,185,129,0.08)"
+                    stroke="#10B981"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                  />
+
+                  <!-- Horizontal Span p1 -> p4 -->
+                  <line id="eyeSpanHorizontal" x1="65" y1="100" x2="295" y2="100" stroke="rgba(255,255,255,0.35)" stroke-width="1.2" stroke-dasharray="4 3" />
+                  <!-- Vertical Spans p2-p6 and p3-p5 -->
+                  <line id="eyeSpanVertLeft" x1="132" y1="68" x2="132" y2="132" stroke="#10B981" stroke-width="1.4" stroke-dasharray="3 2" />
+                  <line id="eyeSpanVertRight" x1="228" y1="68" x2="228" y2="132" stroke="#10B981" stroke-width="1.4" stroke-dasharray="3 2" />
+
+                  <!-- Landmark Nodes p1..p6 -->
+                  <g id="landmarkNodes" font-family="JetBrains Mono, monospace" font-size="10.5">
+                    <g id="node-p1" transform="translate(65,100)">
+                      <circle r="4.5" fill="#09090B" stroke="#10B981" stroke-width="1.8" />
+                      <text x="-22" y="4" fill="#A1A1AA">p1</text>
+                    </g>
+                    <g id="node-p2" transform="translate(132,68)">
+                      <circle r="4.5" fill="#09090B" stroke="#10B981" stroke-width="1.8" />
+                      <text x="-6" y="-10" fill="#A1A1AA">p2</text>
+                    </g>
+                    <g id="node-p3" transform="translate(228,68)">
+                      <circle r="4.5" fill="#09090B" stroke="#10B981" stroke-width="1.8" />
+                      <text x="-6" y="-10" fill="#A1A1AA">p3</text>
+                    </g>
+                    <g id="node-p4" transform="translate(295,100)">
+                      <circle r="4.5" fill="#09090B" stroke="#10B981" stroke-width="1.8" />
+                      <text x="10" y="4" fill="#A1A1AA">p4</text>
+                    </g>
+                    <g id="node-p5" transform="translate(228,132)">
+                      <circle r="4.5" fill="#09090B" stroke="#10B981" stroke-width="1.8" />
+                      <text x="-6" y="18" fill="#A1A1AA">p5</text>
+                    </g>
+                    <g id="node-p6" transform="translate(132,132)">
+                      <circle r="4.5" fill="#09090B" stroke="#10B981" stroke-width="1.8" />
+                      <text x="-6" y="18" fill="#A1A1AA">p6</text>
+                    </g>
+                  </g>
+
+                  <!-- Bottom HUD inside SVG -->
+                  <text x="20" y="180" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="9.5">
+                    EAR = (||p2-p6|| + ||p3-p5||) / (2 * ||p1-p4||)
+                  </text>
+                </svg>
+              </div>
+
+              <div class="sim-controls">
+                <div class="slider-field">
+                  <div class="slider-label-row">
+                    <label for="eyeOpennessSlider">Simulated Eye Openness</label>
+                    <span class="mono-value" id="eyeOpennessValue">82%</span>
+                  </div>
+                  <input
+                    type="range"
+                    id="eyeOpennessSlider"
+                    min="0"
+                    max="100"
+                    value="82"
+                    class="range-input"
+                  />
+                </div>
+
+                <div class="slider-field">
+                  <div class="slider-label-row">
+                    <label for="earThresholdSlider">EAR Threshold</label>
+                    <span class="mono-value" id="earThresholdValue">0.230</span>
+                  </div>
+                  <input
+                    type="range"
+                    id="earThresholdSlider"
+                    min="0.15"
+                    max="0.32"
+                    step="0.005"
+                    value="0.23"
+                    class="range-input"
+                  />
+                </div>
+
+                <div class="preset-btn-row">
+                  <button type="button" class="btn btn-preset" id="simulateBlinkBtn">
+                    Simulate Blink
+                  </button>
+                  <button type="button" class="btn btn-preset btn-preset-amber" id="simulateDrowsyBtn">
+                    Simulate Drowsiness Alert
+                  </button>
+                  <button type="button" class="btn btn-preset" id="resetFocusBtn">
+                    Reset Focus
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Rolling EAR Waveform Canvas + State Transitions -->
+            <div class="sim-panel sim-wave-panel">
+              <div class="sim-panel-header">
+                <span class="mono-label">LIVE ROLLING EAR WAVEFORM</span>
+                <span class="mono-sub">30 FPS TELEMETRY STREAM</span>
+              </div>
+
+              <div class="waveform-canvas-wrap">
+                <canvas id="earWaveformCanvas" class="waveform-canvas" aria-label="Live rolling Eye Aspect Ratio waveform chart"></canvas>
+              </div>
+
+              <!-- State Transition Pipeline -->
+              <div class="state-pipeline" aria-label="Drowsiness State Machine">
+                <div class="pipeline-step active" data-stage="FOCUSED" id="stageFocused">
+                  <span class="stage-code">01</span>
+                  <span class="stage-name">FOCUSED</span>
+                </div>
+                <span class="pipeline-arrow" aria-hidden="true">&rarr;</span>
+                <div class="pipeline-step" data-stage="BLINK" id="stageBlink">
+                  <span class="stage-code">02</span>
+                  <span class="stage-name">BLINK</span>
+                </div>
+                <span class="pipeline-arrow" aria-hidden="true">&rarr;</span>
+                <div class="pipeline-step" data-stage="FATIGUE ALERT TRIGGERED" id="stageAlert">
+                  <span class="stage-code">03</span>
+                  <span class="stage-name">FATIGUE ALERT TRIGGERED</span>
+                </div>
+              </div>
+
+              <!-- Telemetry Readout Grid -->
+              <div class="telemetry-readouts">
+                <div class="telemetry-box">
+                  <span class="telemetry-label">CURRENT EAR</span>
+                  <span class="telemetry-val" id="telemetryEarVal">0.312</span>
+                </div>
+                <div class="telemetry-box">
+                  <span class="telemetry-label">THRESHOLD</span>
+                  <span class="telemetry-val" id="telemetryThreshVal">0.230</span>
+                </div>
+                <div class="telemetry-box">
+                  <span class="telemetry-label">CLOSED FRAMES</span>
+                  <span class="telemetry-val" id="telemetryFramesVal">0 / 18</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Demo Media Gallery -->
+          <div class="media-gallery-block">
+            <div class="media-gallery-header">
+              <div>
+                <span class="mono-label">DEMO MEDIA GALLERY</span>
+                <p class="media-gallery-sub">Click any capture card to open the lightbox viewer.</p>
+              </div>
+              <a
+                href="https://www.linkedin.com/in/madhav-agrawal"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-outline"
+                id="galleryLinkedinBtn"
+              >
+                <span>View on LinkedIn</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+
+            <div class="media-gallery-grid">
+              <!-- Card 1: Video Demo -->
+              <button
+                type="button"
+                class="media-card"
+                data-lightbox-type="video"
+                data-lightbox-src="assets/fatigue-demo.mp4"
+                data-lightbox-title="OpenCV &amp; MediaPipe CV Suite — Full Demo Recording"
+                data-lightbox-caption="68-second live webcam walkthrough covering Gesture-Controlled Mouse, Air Drawing Board, and Blink &amp; Yawn-based Study Fatigue Monitor."
+              >
+                <div class="media-frame">
+                  <video
+                    class="media-el"
+                    src="assets/fatigue-demo.mp4"
+                    muted
+                    playsinline
+                    preload="metadata"
+                    data-media-asset
+                  ></video>
+                  <div class="media-fallback">
+                    <div class="fallback-icon">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                      </svg>
+                    </div>
+                    <span class="fallback-badge">MP4 VIDEO DEMO</span>
+                    <code class="fallback-path">assets/fatigue-demo.mp4</code>
+                  </div>
+                  <span class="media-type-chip">VIDEO · 1:08</span>
+                </div>
+                <div class="media-meta">
+                  <span class="media-title">Live Detection Walkthrough</span>
+                  <span class="media-path">assets/fatigue-demo.mp4</span>
+                </div>
+              </button>
+
+              <!-- Card 2: Snapshot 1 -->
+              <button
+                type="button"
+                class="media-card"
+                data-lightbox-type="image"
+                data-lightbox-src="assets/fatigue-1.jpg"
+                data-lightbox-title="Mode: study — Blink &amp; Yawn Fatigue Telemetry"
+                data-lightbox-caption="Live study-mode HUD tracking EyeDist (0.033), MouthDist (0.004), blink count, and yawn count in real time."
+              >
+                <div class="media-frame">
+                  <img
+                    class="media-el"
+                    src="assets/fatigue-1.jpg"
+                    alt="Study mode fatigue monitor showing blink, yawn, EyeDist, and MouthDist telemetry"
+                    loading="lazy"
+                    data-media-asset
+                  />
+                  <div class="media-fallback">
+                    <div class="fallback-icon">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                        <circle cx="8.5" cy="9.5" r="1.5"></circle>
+                        <path d="m21 15-5-5L5 20"></path>
+                      </svg>
+                    </div>
+                    <span class="fallback-badge">FRAME CAPTURE 01</span>
+                    <code class="fallback-path">assets/fatigue-1.jpg</code>
+                  </div>
+                  <span class="media-type-chip">IMG</span>
+                </div>
+                <div class="media-meta">
+                  <span class="media-title">Mode: study (Blink &amp; Yawn HUD)</span>
+                  <span class="media-path">assets/fatigue-1.jpg</span>
+                </div>
+              </button>
+
+              <!-- Card 3: Snapshot 2 -->
+              <button
+                type="button"
+                class="media-card"
+                data-lightbox-type="image"
+                data-lightbox-src="assets/fatigue-2.jpg"
+                data-lightbox-title="Mode: draw — Air Drawing Board &amp; Hand Tracking"
+                data-lightbox-caption="Finger-tip hand landmark tracking rendering live air-drawn strokes alongside cursor control."
+              >
+                <div class="media-frame">
+                  <img
+                    class="media-el"
+                    src="assets/fatigue-2.jpg"
+                    alt="Air drawing board mode using hand tracking in OpenCV"
+                    loading="lazy"
+                    data-media-asset
+                  />
+                  <div class="media-fallback">
+                    <div class="fallback-icon">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                        <circle cx="8.5" cy="9.5" r="1.5"></circle>
+                        <path d="m21 15-5-5L5 20"></path>
+                      </svg>
+                    </div>
+                    <span class="fallback-badge">FRAME CAPTURE 02</span>
+                    <code class="fallback-path">assets/fatigue-2.jpg</code>
+                  </div>
+                  <span class="media-type-chip">IMG</span>
+                </div>
+                <div class="media-meta">
+                  <span class="media-title">Mode: draw (Air Drawing Board)</span>
+                  <span class="media-path">assets/fatigue-2.jpg</span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. PROJECTS GRID (3 INTERACTIVE CARDS) -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div class="section-kicker">02 // SELECTED ENGINEERING PROJECTS</div>
+          <div class="section-title-row">
+            <h2 class="section-title">Fintech Systems &amp; Production Web</h2>
+          </div>
+          <p class="section-desc">
+            Interactive prototypes and shipped client software spanning quantitative credit risk modeling, live telemetry analytics, and production retail deployment.
+          </p>
+        </div>
+
+        <!-- Active Filter Banner (synced with Tech Stack & Command Palette) -->
+        <div class="active-filter-bar" id="activeFilterBar" hidden>
+          <span class="filter-bar-text">
+            Filtering projects by <strong id="activeFilterName"></strong> (<span id="activeFilterCount">0</span> matching)
+          </span>
+          <button type="button" class="btn-clear-filter" id="clearFilterBtn">Clear filter</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- CARD 1: Credit Risk & Expected Loss Engine -->
+          <article
+            class="card project-card tactile-card filterable-project scroll-reveal"
+            id="projectCreditRisk"
+            data-project-id="credit-risk"
+            data-tech="Python,Data Structures & Algorithms (DSA),OOP"
+          >
+            <div class="card-spotlight-glow" aria-hidden="true"></div>
+
+            <div class="project-card-header">
+              <span class="badge badge-amber">IN PROGRESS</span>
+              <span class="mono-index">02.1</span>
+            </div>
+
+            <h3 class="project-title">Credit Risk &amp; Expected Loss Engine</h3>
+            <p class="project-summary">
+              Modular expected credit loss calculator modeling default probability, severity, and exposure at default in real time.
+            </p>
+
+            <!-- Interactive Expected Loss Calculator -->
+            <div class="risk-calc-widget" aria-label="Expected Loss Interactive Calculator">
+              <div class="risk-calc-output">
+                <div>
+                  <span class="mono-label">EXPECTED LOSS (EL = PD &times; LGD &times; EAD)</span>
+                  <div class="el-amount" id="elAmountReadout">$2,268</div>
+                </div>
+                <span class="risk-tier-badge" id="elRiskTierBadge" data-tier="LOW">LOW RISK</span>
+              </div>
+
+              <div class="calc-sliders">
+                <div class="calc-slider-row">
+                  <div class="slider-label-row">
+                    <label for="pdSlider">PD (Default Prob.)</label>
+                    <span class="mono-value" id="pdValue">4.2%</span>
+                  </div>
+                  <input type="range" id="pdSlider" min="0.5" max="30" step="0.1" value="4.2" class="range-input" />
+                </div>
+
+                <div class="calc-slider-row">
+                  <div class="slider-label-row">
+                    <label for="lgdSlider">LGD (Loss Severity)</label>
+                    <span class="mono-value" id="lgdValue">45%</span>
+                  </div>
+                  <input type="range" id="lgdSlider" min="10" max="90" step="1" value="45" class="range-input" />
+                </div>
+
+                <div class="calc-slider-row">
+                  <div class="slider-label-row">
+                    <label for="eadSlider">EAD (Exposure)</label>
+                    <span class="mono-value" id="eadValue">$120,000</span>
+                  </div>
+                  <input type="range" id="eadSlider" min="10000" max="500000" step="5000" value="120000" class="range-input" />
+                </div>
+              </div>
+
+              <div class="calc-sub-readout">
+                <span>Loss Rate (PD &times; LGD):</span>
+                <strong id="lossRateReadout">1.89%</strong>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tech-tag-row">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Data Structures &amp; Algorithms (DSA)</span>
+                <span class="tech-tag">OOP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2: Interactive Analytics & Risk Dashboard -->
+          <article
+            class="card project-card tactile-card filterable-project scroll-reveal"
+            id="projectAnalytics"
+            data-project-id="analytics-dashboard"
+            data-tech="Python,HTML5,CSS3,JavaScript"
+          >
+            <div class="card-spotlight-glow" aria-hidden="true"></div>
+
+            <div class="project-card-header">
+              <span class="badge badge-amber">IN PROGRESS</span>
+              <span class="mono-index">02.2</span>
+            </div>
+
+            <h3 class="project-title">Interactive Analytics &amp; Risk Dashboard</h3>
+            <p class="project-summary">
+              Interactive risk telemetry interface designed for inspecting portfolio tail exposure, default drift, and scoring separation.
+            </p>
+
+            <!-- Interactive Metric Tabs + SVG Sparkline -->
+            <div class="analytics-widget">
+              <div class="metric-tabs" role="tablist" aria-label="Risk Dashboard Metrics">
+                <button
+                  type="button"
+                  class="metric-tab active"
+                  role="tab"
+                  aria-selected="true"
+                  data-metric="var"
+                >
+                  Portfolio VaR
+                </button>
+                <button
+                  type="button"
+                  class="metric-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-metric="default"
+                >
+                  Default Rate
+                </button>
+                <button
+                  type="button"
+                  class="metric-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-metric="auc"
+                >
+                  Model AUC
+                </button>
+              </div>
+
+              <div class="kpi-panel">
+                <div class="kpi-top">
+                  <div>
+                    <span class="mono-label" id="kpiLabel">99% VALUE AT RISK (10D)</span>
+                    <div class="kpi-value" id="kpiValue">3.42%</div>
+                  </div>
+                  <span class="kpi-delta positive" id="kpiDelta">-0.38% vs prev</span>
+                </div>
+                <p class="kpi-context" id="kpiContext">Rolling 12-window stress simulation curve</p>
+              </div>
+
+              <div class="sparkline-box">
+                <svg
+                  id="analyticsSparklineSvg"
+                  viewBox="0 0 280 86"
+                  class="sparkline-svg"
+                  role="img"
+                  aria-label="Animated metric trend sparkline"
+                >
+                  <defs>
+                    <linearGradient id="sparkFillGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#10B981" stop-opacity="0.26" />
+                      <stop offset="100%" stop-color="#10B981" stop-opacity="0.0" />
+                    </linearGradient>
+                  </defs>
+                  <line x1="8" y1="22" x2="272" y2="22" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" />
+                  <line x1="8" y1="54" x2="272" y2="54" stroke="rgba(255,255,255,0.05)" stroke-dasharray="3 3" />
+                  <path id="sparkAreaPath" d="" fill="url(#sparkFillGrad)" />
+                  <path id="sparkLinePath" d="" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle id="sparkEndDot" cx="272" cy="40" r="3.5" fill="#09090B" stroke="#10B981" stroke-width="2" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tech-tag-row">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3: Shri Krishna Vastralay -->
+          <article
+            class="card project-card tactile-card filterable-project scroll-reveal"
+            id="projectShriKrishna"
+            data-project-id="shri-krishna-vastralay"
+            data-tech="HTML5,CSS3,JavaScript,Git,GitHub,Vercel"
+          >
+            <div class="card-spotlight-glow" aria-hidden="true"></div>
+
+            <div class="project-card-header">
+              <span class="badge badge-emerald">SHIPPED CLIENT SITE</span>
+              <span class="mono-index">02.3</span>
+            </div>
+
+            <h3 class="project-title">Shri Krishna Vastralay</h3>
+            <p class="project-summary">
+              Production client website engineered end-to-end for a retail textile store in Suryagarha, connecting storefront discovery with local search.
+            </p>
+
+            <div class="client-deployment-box">
+              <div class="deploy-row">
+                <span class="deploy-key">PRODUCTION URL</span>
+                <span class="deploy-val mono-emerald">shree-kv.vercel.app</span>
+              </div>
+              <div class="deploy-row">
+                <span class="deploy-key">CI/CD PIPELINE</span>
+                <span class="deploy-val">GitHub &rarr; Vercel Auto-Deploy</span>
+              </div>
+              <div class="deploy-row">
+                <span class="deploy-key">LOCAL DISCOVERY</span>
+                <span class="deploy-val">Verified Google Business Profile &amp; Maps</span>
+              </div>
+              <div class="deploy-row">
+                <span class="deploy-key">LOCATION</span>
+                <span class="deploy-val">Suryagarha, Bihar</span>
+              </div>
+            </div>
+
+            <div class="project-cta-area">
+              <a
+                href="https://shree-kv.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full magnetic-btn"
+                data-magnetic
+              >
+                <span>Visit Live Site</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+
+            <div class="project-footer">
+              <div class="tech-tag-row">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Git</span>
+                <span class="tech-tag">GitHub</span>
+                <span class="tech-tag">Vercel</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HACKATHONS & MILESTONES -->
+    <section class="section milestones-section" id="milestones">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div class="section-kicker">03 // HACKATHONS &amp; MILESTONES</div>
+          <div class="section-title-row">
+            <h2 class="section-title">Rapid Prototyping &amp; Build Logs</h2>
+          </div>
+          <p class="section-desc">
+            Competitive engineering sprints focused on problem decomposition, functional prototypes, and live demonstrations.
+          </p>
+        </div>
+
+        <div class="milestones-grid">
+          <!-- SIH 2025 -->
+          <article
+            class="card milestone-card tactile-card filterable-project scroll-reveal"
+            data-project-id="sih-2025"
+            data-tech="Python,C++,OpenCV,Git,GitHub"
+          >
+            <div class="card-spotlight-glow" aria-hidden="true"></div>
+
+            <div class="milestone-header">
+              <span class="badge badge-emerald">TOP 50 · INTERNAL ROUND QUALIFIER</span>
+              <span class="mono-team">TEAM &ldquo;semi colon Y&rdquo;</span>
+            </div>
+
+            <h3 class="milestone-title">Smart India Hackathon (SIH) 2025</h3>
+            <p class="milestone-body">
+              Cleared Round 1 of the SIT Internal Hackathon among the <strong>Top 50 teams</strong> on problem statement <strong>SIH12507</strong>: building a computer program to identify the mathematical design principles behind Kolam art (symmetry, graph theory, fractals, and formal language theory) and algorithmically recreate them.
+            </p>
+
+            <ul class="milestone-highlights">
+              <li>Digital archive of Kolam designs &amp; AI-based pattern recognition</li>
+              <li>Interactive learning mode, youth gamification &amp; community sharing</li>
+            </ul>
+
+            <button
+              type="button"
+              class="milestone-photo-frame"
+              data-lightbox-type="image"
+              data-lightbox-src="assets/hackathon-2025.jpg"
+              data-lightbox-title="Smart India Hackathon (SIH) 2025 — Team Semi-colon-Y"
+              data-lightbox-caption="SIH12507: Identifying mathematical design principles behind Kolam designs and recreating them (Internal Round Qualifier — Top 50, SIT Pune)."
+            >
+              <img
+                class="media-el"
+                src="assets/hackathon-2025.jpg"
+                alt="Smart India Hackathon 2025 Team Semi-colon-Y presentation"
+                loading="lazy"
+                data-media-asset
+              />
+              <div class="media-fallback">
+                <div class="fallback-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                    <circle cx="8.5" cy="9.5" r="1.5"></circle>
+                    <path d="m21 15-5-5L5 20"></path>
+                  </svg>
+                </div>
+                <span class="fallback-badge">SIH 2025 PHOTO FRAME</span>
+                <code class="fallback-path">assets/hackathon-2025.jpg</code>
+              </div>
+              <span class="photo-zoom-hint">Click to inspect</span>
+            </button>
+
+            <div class="milestone-teammates">
+              <span class="mono-label">TEAMMATES</span>
+              <div class="teammate-links">
+                <a href="https://www.linkedin.com/in/harshita-bothra-178bb4377/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Harshita Bothra</a>
+                <a href="https://www.linkedin.com/in/om-kumar-1aa30137b/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Om Kumar</a>
+                <a href="https://www.linkedin.com/in/vishva-bharambe-8b1135375/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Vishva Bharambe</a>
+                <span class="teammate-chip teammate-static">Sarthak</span>
+              </div>
+            </div>
+
+            <div class="milestone-footer">
+              <span class="mono-sub">Problem ID: SIH12507 &middot; Lavale, Pune (Sept 2025)</span>
+            </div>
+          </article>
+
+          <!-- SIH 2026 -->
+          <article
+            class="card milestone-card tactile-card filterable-project scroll-reveal"
+            data-project-id="hackathon-2026"
+            data-tech="Python,HTML5,CSS3,JavaScript,Git,GitHub,Vercel"
+          >
+            <div class="card-spotlight-glow" aria-hidden="true"></div>
+
+            <div class="milestone-header">
+              <span class="badge badge-amber">SIH 2026 · HARDWARE &amp; IOT</span>
+              <span class="mono-team">TEAM AIRAVAT</span>
+            </div>
+
+            <h3 class="milestone-title">Smart India Hackathon (SIH) 2026</h3>
+            <p class="milestone-body">
+              Engineered a low-cost, lightweight, portable milk-chilling solution for dairy farmers with <strong>Team Airavat</strong>, targeting <strong>6–8&deg;C thermal retention for up to 12 hours</strong>.
+            </p>
+
+            <ul class="milestone-highlights">
+              <li>PCM-based cooling architecture, component selection &amp; thermal testing</li>
+              <li>ESP32 sensor integration, system design &amp; physical prototype validation</li>
+            </ul>
+
+            <button
+              type="button"
+              class="milestone-photo-frame"
+              data-lightbox-type="image"
+              data-lightbox-src="assets/hackathon-2026.jpg"
+              data-lightbox-title="Smart India Hackathon 2026 — Team Airavat"
+              data-lightbox-caption="Team Airavat at SIT Internal Round (Smart India Hackathon 2026) — portable PCM + ESP32 milk-chilling prototype."
+            >
+              <img
+                class="media-el"
+                src="assets/hackathon-2026.jpg"
+                alt="Smart India Hackathon 2026 Team Airavat group photo"
+                loading="lazy"
+                data-media-asset
+              />
+              <div class="media-fallback">
+                <div class="fallback-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                    <circle cx="8.5" cy="9.5" r="1.5"></circle>
+                    <path d="m21 15-5-5L5 20"></path>
+                  </svg>
+                </div>
+                <span class="fallback-badge">HACKATHON 2026 PHOTO FRAME</span>
+                <code class="fallback-path">assets/hackathon-2026.jpg</code>
+              </div>
+              <span class="photo-zoom-hint">Click to inspect</span>
+            </button>
+
+            <div class="milestone-thumb-strip" aria-label="SIH 2026 additional photos">
+              <button
+                type="button"
+                class="milestone-thumb"
+                data-lightbox-type="image"
+                data-lightbox-src="assets/hackathon-2026-2.jpg"
+                data-lightbox-title="SIH 2026 — Team Airavat Build &amp; System Review"
+                data-lightbox-caption="Working through system design and prototype specifications at SIT Pune (Sept 2026)."
+              >
+                <img src="assets/hackathon-2026-2.jpg" alt="Team Airavat reviewing prototype on laptop" loading="lazy" />
+              </button>
+              <button
+                type="button"
+                class="milestone-thumb"
+                data-lightbox-type="image"
+                data-lightbox-src="assets/hackathon-2026-3.jpg"
+                data-lightbox-title="SIH 2026 — Team Airavat Prototyping Sprint"
+                data-lightbox-caption="Live prototyping and presentation preparation with Team Airavat."
+              >
+                <img src="assets/hackathon-2026-3.jpg" alt="Team Airavat collaborating during SIH 2026 sprint" loading="lazy" />
+              </button>
+            </div>
+
+            <div class="milestone-teammates">
+              <span class="mono-label">TEAMMATES</span>
+              <div class="teammate-links">
+                <a href="https://www.linkedin.com/in/chetan-dhengle-344673344/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Chetan Dhengle</a>
+                <a href="https://www.linkedin.com/in/shaurya-poojary-4194b9431/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Shaurya Poojary</a>
+                <a href="https://www.linkedin.com/in/tuviksha-parmar-259777424/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Tuviksha Parmar</a>
+                <a href="https://www.linkedin.com/in/yuvraj-jadhav-2b9548404/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Yuvraj Jadhav</a>
+                <a href="https://www.linkedin.com/in/neeti-arya-5057aa421/" target="_blank" rel="noopener noreferrer" class="teammate-chip">Neeti Arya</a>
+              </div>
+            </div>
+
+            <div class="milestone-footer">
+              <span class="mono-sub">Focus: PCM Cooling &middot; ESP32 Integration &middot; Nande, Pune (Sept 2026)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AUTHENTIC TECH STACK (INTERACTIVE FILTER) -->
+    <section class="section stack-section" id="stack">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div class="section-kicker">04 // AUTHENTIC TECH STACK</div>
+          <div class="section-title-row">
+            <h2 class="section-title">Core Languages, Vision &amp; Web Tooling</h2>
+          </div>
+          <p class="section-desc">
+            Select any skill below to highlight the projects and builds that actively use it.
+          </p>
+        </div>
+
+        <div class="card stack-panel scroll-reveal">
+          <div class="stack-panel-top">
+            <span class="mono-label">INTERACTIVE SKILL FILTER (11 CORE SKILLS)</span>
+            <span class="stack-status-msg" id="stackFilterStatus">Showing all projects</span>
+          </div>
+
+          <div class="stack-chip-grid" id="stackChipGrid" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="skill-chip" data-skill="Python">Python</button>
+            <button type="button" class="skill-chip" data-skill="C++">C++</button>
+            <button type="button" class="skill-chip" data-skill="OpenCV">OpenCV</button>
+            <button type="button" class="skill-chip" data-skill="Data Structures & Algorithms (DSA)">Data Structures &amp; Algorithms (DSA)</button>
+            <button type="button" class="skill-chip" data-skill="OOP">OOP</button>
+            <button type="button" class="skill-chip" data-skill="HTML5">HTML5</button>
+            <button type="button" class="skill-chip" data-skill="CSS3">CSS3</button>
+            <button type="button" class="skill-chip" data-skill="JavaScript">JavaScript</button>
+            <button type="button" class="skill-chip" data-skill="Git">Git</button>
+            <button type="button" class="skill-chip" data-skill="GitHub">GitHub</button>
+            <button type="button" class="skill-chip" data-skill="Vercel">Vercel</button>
+          </div>
+
+          <div class="stack-matches-summary" id="stackMatchesSummary" hidden>
+            <span class="mono-sub" id="stackMatchesList"></span>
+            <button type="button" class="btn-clear-filter" id="stackResetBtn">Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div class="footer-name">Madhav Agrawal</div>
+        <div class="footer-sub">B.Tech Robotics &amp; Automation (2025–2029) &middot; Symbiosis Institute of Technology, Pune</div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/madhav4coding" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/madhav-agrawal" target="_blank" rel="noopener noreferrer" class="footer-link" id="footerLinkedinLink">LinkedIn</a>
+        <a href="https://shree-kv.vercel.app" target="_blank" rel="noopener noreferrer" class="footer-link">Shri Krishna Vastralay</a>
+        <button type="button" class="footer-link footer-link-btn" id="footerContactBtn">Email / Contact</button>
+        <button type="button" class="footer-link footer-link-btn" id="footerCmdBtn">Ctrl + K</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- COMMAND PALETTE MODAL (Ctrl + K / Cmd + K) -->
+  <div class="modal-backdrop" id="commandPaletteModal" role="dialog" aria-modal="true" aria-labelledby="cmdInputLabel" hidden>
+    <div class="cmd-dialog">
+      <div class="cmd-search-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <label for="cmdSearchInput" id="cmdInputLabel" class="sr-only">Search sections, projects, actions, or tech stack</label>
+        <input
+          type="text"
+          id="cmdSearchInput"
+          class="cmd-search-input"
+          placeholder="Jump to section, preview project, filter tech stack, or copy links..."
+          autocomplete="off"
+        />
+        <kbd class="cmd-esc">ESC</kbd>
+      </div>
+
+      <div class="cmd-results" id="cmdResultsList" role="listbox"></div>
+
+      <div class="cmd-footer-hints">
+        <span><kbd>&uarr;</kbd><kbd>&darr;</kbd> Navigate</span>
+        <span><kbd>Enter</kbd> Execute</span>
+        <span><kbd>Esc</kbd> Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX VIEWER MODAL -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div>
+          <span class="mono-label" id="lightboxPath">assets/fatigue-demo.mp4</span>
+          <h3 class="lightbox-title" id="lightboxTitle">Media Preview</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="lightboxCloseBtn" aria-label="Close lightbox">
+          &times;
+        </button>
+      </div>
+
+      <div class="lightbox-stage" id="lightboxStage"></div>
+
+      <div class="lightbox-footer">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+        <div class="lightbox-nav">
+          <button type="button" class="btn btn-sm btn-outline" id="lightboxPrevBtn">&larr; Prev</button>
+          <button type="button" class="btn btn-sm btn-outline" id="lightboxNextBtn">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EMAIL / CONTACT MODAL -->
+  <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle" hidden>
+    <div class="contact-dialog">
+      <div class="lightbox-header">
+        <div>
+          <span class="mono-label">DIRECT CONTACT</span>
+          <h3 class="lightbox-title" id="contactModalTitle">Get in Touch — Madhav Agrawal</h3>
+        </div>
+        <button type="button" class="modal-close-btn" id="contactCloseBtn" aria-label="Close contact dialog">
+          &times;
+        </button>
+      </div>
+
+      <div class="contact-body">
+        <div class="contact-quick-cards">
+          <div class="contact-info-row">
+            <div>
+              <span class="mono-label">EMAIL ADDRESS</span>
+              <div class="contact-value" id="contactEmailDisplay">hello@madhavagrawal.dev</div>
+            </div>
+            <button type="button" class="btn btn-sm btn-outline" id="copyEmailBtn">Copy Email</button>
+          </div>
+
+          <div class="contact-info-row">
+            <div>
+              <span class="mono-label">GITHUB PROFILE</span>
+              <div class="contact-value">github.com/madhav4coding</div>
+            </div>
+            <button type="button" class="btn btn-sm btn-outline" id="copyGithubBtn">Copy URL</button>
+          </div>
+        </div>
+
+        <form class="contact-compose" id="contactComposeForm">
+          <div class="form-field">
+            <label for="contactSubject">Subject</label>
+            <input type="text" id="contactSubject" class="text-input" value="Portfolio Inquiry — Madhav Agrawal" required />
+          </div>
+          <div class="form-field">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="3" class="text-input" placeholder="Write a quick note about an engineering role, project, or collaboration..."></textarea>
+          </div>
+          <div class="contact-form-actions">
+            <button type="submit" class="btn btn-primary">Open in Mail Client</button>
+            <a href="https://github.com/madhav4coding" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Open GitHub</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
