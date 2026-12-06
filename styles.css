@@ -1546,19 +1546,19 @@ a {
   object-fit: cover;
 }
 
-.milestone-teammates {
+.milestone-s {
   display: flex;
   flex-direction: column;
   gap: 7px;
 }
 
-.teammate-links {
+.-links {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.teammate-chip {
+.-chip {
   font-family: var(--font-mono);
   font-size: 0.7rem;
   color: var(--text-secondary);
@@ -1569,13 +1569,13 @@ a {
   transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease;
 }
 
-a.teammate-chip:hover {
+a.-chip:hover {
   color: var(--emerald);
   border-color: var(--emerald-border);
   background: var(--emerald-dim);
 }
 
-.teammate-static {
+.-static {
   cursor: default;
 }
 
